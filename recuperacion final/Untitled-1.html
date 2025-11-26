@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan de Mejoramiento - Taller de Automatización</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>PLAN DE MEJORAMIENTO<br>TALLER DE AUTOMATIZACIÓN</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#documentacion">Documentación</a></li>
+        <li><a href="#objetivo">Objetivo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p><strong>Nombre del estudiante:</strong> Gabriel Tique</p>
+    <p>Este proyecto consiste en la creación de un sistema automatizado utilizando Arduino, diseñado para simular el panel de control de una nave espacial mediante el uso de LEDs y un pulsador.</p>
+
+    <!-- Imagen del proyecto -->
+    <h3>Imagen del Proyecto</h3>
+    <img src="proyecto.jpeg" alt="Imagen del proyecto" style="width:60%; border-radius:10px; display:block; margin:auto; box-shadow:0 0 15px #00eaff;">
+  </section>
+
+  <section id="documentacion">
+    <h2>Documentación del Proyecto</h2>
+
+    <h3>1. Descripción del sistema automatizado</h3>
+    <p>El proyecto consiste en crear una interfaz estilo “nave espacial” usando una placa Arduino. El sistema permite encender y controlar LEDs mediante un pulsador. Cuando el usuario presiona el botón, los LEDs rojos se encienden o parpadean, simulando una consola de control.</p>
+
+    <h3>2. Funcionamiento del sistema</h3>
+    <p>El LED verde muestra que el sistema está encendido.</p>
+    <ul>
+      <li><strong>Si el pulsador NO está presionado:</strong> LED verde encendido y LEDs rojos apagados.</li>
+      <li><strong>Si el pulsador SÍ está presionado:</strong> LEDs rojos parpadean y el LED verde se apaga.</li>
+    </ul>
+
+    <h3>3. Componentes del sistema</h3>
+    <ul>
+      <li>Placa Arduino UNO</li>
+      <li>Protoboard</li>
+      <li>1 pulsador</li>
+      <li>1 LED verde</li>
+      <li>2 LEDs rojos</li>
+      <li>Resistencias de 220 Ω para los LEDs</li>
+      <li>Resistencia de 10 kΩ para el pulsador</li>
+      <li>Cables de conexión</li>
+    </ul>
+
+    <h3>4. Conexiones del circuito</h3>
+    <ul>
+      <li>LEDs rojos → pines digitales 4 y 5.</li>
+      <li>LED verde → pin digital 3.</li>
+      <li>Pulsador → pin 2 con resistencia de 10 kΩ a tierra.</li>
+      <li>Alimentación → pines 5V y GND del Arduino.</li>
+    </ul>
+
+    <h3>5. Lógica del programa</h3>
+    <ul>
+      <li>Los LEDs se configuran como salidas.</li>
+      <li>El pulsador se configura como entrada.</li>
+      <li>El sistema lee continuamente el estado del pulsador.</li>
+      <li>Si el pulsador está en LOW: LED verde encendido y LEDs rojos apagados.</li>
+      <li>Si el pulsador está en HIGH: LED verde apagado y LEDs rojos parpadean cada 250 ms.</li>
+    </ul>
+
+    <!-- Video -->
+    <h3>Video del Proyecto</h3>
+    <video src="video de proyecto.mp4" controls style="width:70%; display:block; margin:auto; border-radius:10px; box-shadow:0 0 15px #00eaff;"></video>
+
+  </section>
+
+  <section id="objetivo">
+    <h2>6. Objetivo del Proyecto</h2>
+    <p>Crear una interfaz sencilla de control usando Arduino, aprendiendo sobre uso de entradas y salidas digitales, manejo de pulsadores, control de LEDs, variables, instrucciones condicionales y lectura digital.</p>
+  </section>
+
+  <footer style="text-align:center; padding:1rem; margin-top:2rem; color:#00eaff; text-shadow:0 0 10px #00eaff;">
+    Proyecto desarrollado por <strong>Gabriel Tique</strong> — Taller de Automatización
+  </footer>
+
+</body>
+</html>
+
